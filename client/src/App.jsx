@@ -5,7 +5,7 @@ import Login from "./pages/Login";
 import Signup from "./pages/Signup";
 import CreateEvent from "./pages/CreateEvent";
 import Events from "./pages/Events";
-import EditEvent from "./pages/EditEvent";
+import EditEvent from "./pages/EditEvent.jsx";
 
 function App() {
   return (
